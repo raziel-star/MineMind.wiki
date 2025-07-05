@@ -2,7 +2,7 @@
 
 *MineMind* is an advanced Minecraft AI system powered by a real-time neural network model called *TorchMind. It listens to natural language commands in **Hebrew and English*, learns new actions on the fly, and executes them intelligently inside the Minecraft world – without any external API or mods.
 
-> 🤖 Project Version: SentinelAI 1.6  
+> 🤖 Project Version: SentinelAI 1.8 
 > 🧠 Model: TorchMind (PyTorch NLP model)  
 > 🌐 Repository: [GitHub.com/raziel-star/MineMind](https://github.com/raziel-star/MineMind)
 
